@@ -1,4 +1,6 @@
 import React from 'react';
+import Image from '../components/Image';
+import DiamondBand01 from '../assets/products/diamond-band-01.webp';
 
 const BrandLogos = () => {
   return (
@@ -27,10 +29,9 @@ const BrandLogos = () => {
 
         {/* Right Side: Image and Floating Box */}
         <div className="w-full md:w-1/2 relative h-[300px] md:h-full">
-          <div 
-            className="absolute inset-0 bg-cover bg-center"
-            style={{ backgroundImage: "url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1000&auto=format&fit=crop')" }}
-          ></div>
+          <div className="absolute inset-0">
+            <Image src={DiamondBand01} alt="Signature Eternity Band" className="w-full h-full" loading="eager" />
+          </div>
           
           {/* Floating Box */}
           <div className="absolute top-1/2 -translate-y-1/2 left-0 md:-left-8 bg-ivory/95 p-6 shadow-md border border-espresso/5 min-w-[280px]">

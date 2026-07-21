@@ -1,36 +1,74 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { useToast } from '../context/ToastContext';
+import Image from '../components/Image';
+import NewsletterBg from '../assets/backgrounds/newsletter-bg.webp';
 
 const Newsletter = () => {
+  const [email, setEmail] = useState('');
+  const [status, setStatus] = useState('idle'); // idle | success | duplicate | error
+  const { showToast } = useToast();
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    const trimmed = email.trim().toLowerCase();
+    if (!trimmed) return;
+
+    const subscribers = JSON.parse(localStorage.getItem('viora_subscribers') || '[]');
+    if (subscribers.includes(trimmed)) {
+      setStatus('duplicate');
+      return;
+    }
+    subscribers.push(trimmed);
+    localStorage.setItem('viora_subscribers', JSON.stringify(subscribers));
+    setStatus('success');
+    setEmail('');
+    showToast('You\'re on the list. Welcome to the Private List.', 'success');
+  };
+
   return (
-    <section className="relative min-h-[90vh] pt-48 pb-24 flex items-center justify-center text-ivory px-4 overflow-hidden">
-      <div 
-        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('https://images.unsplash.com/photo-1594912952488-87d402de3443?q=80&w=2000&auto=format&fit=crop')" }}
-      >
-        <div className="absolute inset-0 bg-espresso/60 backdrop-blur-sm"></div>
+    <section className="relative min-h-[90vh] py-32 flex items-center justify-center text-ivory px-4 overflow-hidden">
+      <div className="absolute inset-0 z-0">
+        <Image src={NewsletterBg} alt="Newsletter Background" className="w-full h-full" />
+        <div className="absolute inset-0 bg-espresso/70"></div>
       </div>
 
-      <div className="relative z-10 text-center max-w-2xl mx-auto w-full">
-        <h4 className="uppercase tracking-widest text-xs font-semibold text-gold mb-4">The Private List</h4>
-        <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif font-light mb-8 leading-tight">
-          Receive first looks, private invitations, and the occasional love note.
+      <div className="relative z-10 text-center max-w-4xl mx-auto w-full">
+        <h4 className="uppercase tracking-[0.3em] text-[10px] md:text-xs font-semibold text-gold mb-6">
+          The Private List
+        </h4>
+        <h2 className="text-4xl md:text-5xl lg:text-[4.5rem] font-serif font-light mb-12 leading-[1.1] max-w-3xl mx-auto">
+          Receive first looks,<br className="hidden md:block"/> private invitations, and<br className="hidden md:block"/> the occasional love<br className="hidden md:block"/> note.
         </h2>
-        
-        <form className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-12">
-          <input 
-            type="email" 
-            placeholder="your@email.com" 
-            className="bg-transparent border border-ivory/50 text-ivory px-6 py-4 w-full sm:w-2/3 focus:outline-none focus:border-gold placeholder:text-ivory/50"
-            required
-          />
-          <button 
-            type="submit"
-            className="bg-gold text-espresso px-8 py-4 uppercase tracking-widest text-xs font-semibold hover:bg-ivory transition-colors duration-500 w-full sm:w-auto shrink-0"
-          >
-            Subscribe
-          </button>
-        </form>
-        <p className="text-[10px] uppercase tracking-widest text-ivory/50 mt-6">
+
+        {status === 'success' ? (
+          <div className="mt-12 py-6 border border-ivory/20 max-w-md mx-auto bg-espresso/20">
+            <p className="font-serif italic text-2xl text-ivory mb-2">You're on the list.</p>
+            <p className="text-sm text-ivory/70">Expect something beautiful in your inbox soon.</p>
+          </div>
+        ) : (
+          <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-8">
+            <input
+              type="email"
+              value={email}
+              onChange={(e) => { setEmail(e.target.value); setStatus('idle'); }}
+              placeholder="your@email.com"
+              className="bg-espresso/20 border border-ivory/30 text-ivory px-6 py-4 w-full sm:w-[320px] focus:outline-none focus:border-ivory placeholder:text-ivory/50 text-sm transition-colors"
+              required
+            />
+            <button
+              type="submit"
+              className="bg-[#E6D7BD] text-espresso px-12 py-4 uppercase tracking-[0.2em] text-[10px] font-bold hover:bg-ivory transition-colors duration-500 w-full sm:w-auto shrink-0"
+            >
+              Subscribe
+            </button>
+          </form>
+        )}
+
+        {status === 'duplicate' && (
+          <p className="text-gold text-xs mt-4 uppercase tracking-widest">You're already on the list.</p>
+        )}
+
+        <p className="text-[11px] md:text-xs font-sans tracking-wide text-ivory/60 mt-6">
           Receive 5% toward your first piece. Unsubscribe anytime.
         </p>
       </div>

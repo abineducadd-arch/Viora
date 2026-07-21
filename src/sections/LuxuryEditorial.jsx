@@ -1,24 +1,33 @@
 import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import Image from '../components/Image';
+import EditorialFull from '../assets/lifestyle/editorial-full.webp';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const LuxuryEditorial = () => {
   const sectionRef = useRef(null);
+  const imageContainerRef = useRef(null);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      gsap.to(sectionRef.current, {
-        backgroundPosition: "50% 100%",
-        ease: "none",
-        scrollTrigger: {
-          trigger: sectionRef.current,
-          start: "top bottom",
-          end: "bottom top",
-          scrub: true
-        }
-      });
+      const img = imageContainerRef.current.querySelector('img');
+      if (img) {
+        // Set initial object position
+        gsap.set(img, { objectPosition: "50% 0%" });
+        
+        gsap.to(img, {
+          objectPosition: "50% 100%",
+          ease: "none",
+          scrollTrigger: {
+            trigger: sectionRef.current,
+            start: "top bottom",
+            end: "bottom top",
+            scrub: true
+          }
+        });
+      }
     });
 
     return () => ctx.revert();
@@ -27,9 +36,11 @@ const LuxuryEditorial = () => {
   return (
     <section 
       ref={sectionRef} 
-      className="relative h-[80vh] w-full flex items-center justify-center text-ivory bg-cover bg-center"
-      style={{ backgroundImage: "url('https://images.unsplash.com/photo-1601297746146-563b7e77dbad?q=80&w=2000&auto=format&fit=crop')" }}
+      className="relative h-[80vh] w-full flex items-center justify-center text-ivory overflow-hidden"
     >
+      <div ref={imageContainerRef} className="absolute inset-0">
+        <Image src={EditorialFull} alt="Luxury Editorial" className="w-full h-full" />
+      </div>
       <div className="absolute inset-0 bg-espresso/40"></div>
       
       <div className="relative z-10 text-center max-w-3xl px-4">

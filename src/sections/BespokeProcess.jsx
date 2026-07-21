@@ -2,6 +2,8 @@ import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowRight } from 'lucide-react';
+import Image from '../components/Image';
+import BespokeHero from '../assets/hero/bespoke-hero.webp';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -77,11 +79,13 @@ const BespokeProcess = () => {
         
         {/* Left: Editorial Image */}
         <div className="relative h-[600px] lg:h-[800px] w-full overflow-hidden">
-          <div 
-            ref={imageRef}
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-            style={{ backgroundImage: "url('https://images.unsplash.com/photo-1588629737119-3540ebf5139a?q=80&w=1500&auto=format&fit=crop')" }}
-          ></div>
+          <div ref={imageRef} className="absolute inset-0">
+            <Image 
+              src={BespokeHero} 
+              alt="Bespoke Process" 
+              className="w-full h-full" 
+            />
+          </div>
         </div>
 
         {/* Right: Timeline Content */}

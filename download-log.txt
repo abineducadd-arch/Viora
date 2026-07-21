@@ -1,0 +1,46 @@
+
+=== Downloading 40 images ===
+
+  [SKIP] /src/assets/hero/hero-main.jpg already exists
+  [ERR] hero/bespoke-hero.jpg: HTTP 404 for https://images.unsplash.com/photo-1588629737119-3540ebf5139a?q=80&w=2000&auto=format&fit=crop
+  [ERR] products/ethereal-eternity-01.jpg: fetch failed
+  [SKIP] /src/assets/products/diamond-band-01.jpg already exists
+  [ERR] products/luminous-halo-01.jpg: HTTP 404 for https://images.unsplash.com/photo-1599643478514-4a220268cc6a?q=80&w=1200&auto=format&fit=crop
+  [ERR] products/horizon-band-01.jpg: HTTP 404 for https://images.unsplash.com/photo-1588629737119-3540ebf5139a?q=80&w=1200&auto=format&fit=crop
+  [SKIP] /src/assets/products/refined-band-01.jpg already exists
+  [ERR] products/celestial-solitaire-01.jpg: HTTP 404 for https://images.unsplash.com/photo-1584347576571-081e64903328?q=80&w=1200&auto=format&fit=crop
+  [ERR] products/aurora-pave-01.jpg: HTTP 404 for https://images.unsplash.com/photo-1599643477874-5c866f5c5315?q=80&w=1200&auto=format&fit=crop
+  [ERR] products/emerald-eternity-01.jpg: HTTP 404 for https://images.unsplash.com/photo-1615655406736-b3f50ef90f9b?q=80&w=1200&auto=format&fit=crop
+  [ERR] products/sapphire-bridal-01.jpg: HTTP 404 for https://images.unsplash.com/photo-1596740156385-e11de6071911?q=80&w=1200&auto=format&fit=crop
+  [ERR] products/soleil-solitaire-02.jpg: HTTP 404 for https://images.unsplash.com/photo-1599643478524-fb66f70362f7?q=80&w=1200&auto=format&fit=crop
+  [ERR] collections/eternity-collection.jpg: HTTP 404 for https://images.unsplash.com/photo-1605100804763-247f67b2548e?q=80&w=2000&auto=format&fit=crop
+  [SKIP] /src/assets/collections/wedding-bands-collection.jpg already exists
+  [ERR] collections/bridal-collection.jpg: HTTP 404 for https://images.unsplash.com/photo-1596740156385-e11de6071911?q=80&w=2000&auto=format&fit=crop
+  [ERR] collections/solitaire-collection.jpg: HTTP 404 for https://images.unsplash.com/photo-1584347576571-081e64903328?q=80&w=2000&auto=format&fit=crop
+  [ERR] collections/pave-bands-collection.jpg: HTTP 404 for https://images.unsplash.com/photo-1599643477874-5c866f5c5315?q=80&w=2000&auto=format&fit=crop
+  [SKIP] /src/assets/collections/high-jewelry-collection.jpg already exists
+  [SKIP] /src/assets/collections/archive-collection.jpg already exists
+  [ERR] journal/journal-cover-01.jpg: HTTP 404 for https://images.unsplash.com/photo-1605100804763-247f67b2548e?q=80&w=1600&auto=format&fit=crop
+  [ERR] journal/journal-cover-02.jpg: HTTP 404 for https://images.unsplash.com/photo-1599643477874-5c866f5c5315?q=80&w=1600&auto=format&fit=crop
+  [SKIP] /src/assets/journal/journal-cover-03.jpg already exists
+  [ERR] journal/journal-cover-04.jpg: HTTP 404 for https://images.unsplash.com/photo-1584347576571-081e64903328?q=80&w=1600&auto=format&fit=crop
+  [ERR] gemstones/emerald.jpg: HTTP 404 for https://images.unsplash.com/photo-1615655406736-b3f50ef90f9b?q=80&w=800&auto=format&fit=crop
+  [ERR] gemstones/sapphire.jpg: HTTP 404 for https://images.unsplash.com/photo-1596740156385-e11de6071911?q=80&w=800&auto=format&fit=crop
+  [ERR] gemstones/ruby.jpg: HTTP 404 for https://images.unsplash.com/photo-1601297746146-563b7e77dbad?q=80&w=800&auto=format&fit=crop
+  [ERR] gemstones/diamond.jpg: HTTP 404 for https://images.unsplash.com/photo-1584347576571-081e64903328?q=80&w=800&auto=format&fit=crop
+  [SKIP] /src/assets/lifestyle/lifestyle-minimalist.jpg already exists
+  [ERR] lifestyle/lifestyle-classicist.jpg: HTTP 404 for https://images.unsplash.com/photo-1599643478524-fb66f70362f7?q=80&w=800&auto=format&fit=crop
+  [SKIP] /src/assets/lifestyle/lifestyle-maximalist.jpg already exists
+  [ERR] lifestyle/editorial-full.jpg: HTTP 404 for https://images.unsplash.com/photo-1601297746146-563b7e77dbad?q=80&w=2000&auto=format&fit=crop
+  [ERR] lifestyle/stack-portrait-01.jpg: HTTP 404 for https://images.unsplash.com/photo-1596740156385-e11de6071911?q=80&w=800&auto=format&fit=crop
+  [ERR] lifestyle/stack-portrait-02.jpg: HTTP 404 for https://images.unsplash.com/photo-1605100804763-247f67b2548e?q=80&w=800&auto=format&fit=crop
+  [SKIP] /src/assets/lifestyle/ring-detail-01.jpg already exists
+  [SKIP] /src/assets/lifestyle/ring-detail-02.jpg already exists
+  [ERR] lifestyle/instagram-01.jpg: HTTP 404 for https://images.unsplash.com/photo-1599643478514-4a220268cc6a?q=80&w=400&auto=format&fit=crop
+  [ERR] lifestyle/instagram-02.jpg: HTTP 404 for https://images.unsplash.com/photo-1605100804763-247f67b2548e?q=80&w=400&auto=format&fit=crop
+  [SKIP] /src/assets/lifestyle/instagram-03.jpg already exists
+  [ERR] lifestyle/instagram-04.jpg: HTTP 404 for https://images.unsplash.com/photo-1615655406736-b3f50ef90f9b?q=80&w=400&auto=format&fit=crop
+  [SKIP] /src/assets/backgrounds/newsletter-bg.jpg already exists
+
+=== Complete: 0 downloaded, 13 skipped, 27 failed ===
+

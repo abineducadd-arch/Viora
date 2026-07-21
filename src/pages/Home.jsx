@@ -1,10 +1,8 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
-import AnnouncementBar from '../layout/AnnouncementBar';
-import Navbar from '../layout/Navbar';
-import Footer from '../layout/Footer';
+import PageLayout from '../components/PageLayout';
 
-// Sections
+// Sections (all untouched)
 import Hero from '../sections/Hero';
 import BrandLogos from '../sections/BrandLogos';
 import CollectionCategories from '../sections/CollectionCategories';
@@ -22,34 +20,28 @@ import Newsletter from '../sections/Newsletter';
 
 const Home = () => {
   return (
-    <>
+    <PageLayout>
       <Helmet>
-        <title>Maison D'Or | Fine Jewelry</title>
-        <meta name="description" content="Discover Maison D'Or's collection of fine jewelry, bespoke designs, and ethically sourced gemstones." />
+        <title>Viora | Fine Jewelry</title>
+        <meta name="description" content="Discover Viora's collection of fine jewelry, bespoke designs, and ethically sourced gemstones." />
       </Helmet>
-      
-      <AnnouncementBar />
-      <Navbar />
-      
-      <main>
-        <Hero />
-        <BrandLogos />
-        <CollectionCategories />
-        <FeaturedProducts />
-        <SignatureCollection />
-        <StackBuilder />
-        <GemstoneCollection />
-        <BespokeProcess />
-        <LuxuryEditorial />
-        <MagazineJournal />
-        <Testimonials />
-        <InstagramGallery />
-        <FAQ />
-        <Newsletter />
-      </main>
 
-      <Footer />
-    </>
+      <Hero />
+      <BrandLogos />
+      <CollectionCategories />
+      <FeaturedProducts />
+      <SignatureCollection />
+      <GemstoneCollection />
+      <StackBuilder />
+      
+      <BespokeProcess />
+      <LuxuryEditorial />
+      <MagazineJournal />
+      <Testimonials />
+      <InstagramGallery />
+      <FAQ />
+      <Newsletter />
+    </PageLayout>
   );
 };
 

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Plus, Minus } from 'lucide-react';
 
 const faqs = [
-  { q: "What is included with my Maison D'Or ring?", a: "Every Maison D'Or ring arrives in our signature velvet box, accompanied by a GIA certificate, a certificate of authenticity, and a lifetime care guide." },
+  { q: "What is included with my Viora ring?", a: "Every Viora ring arrives in our signature velvet box, accompanied by a GIA certificate, a certificate of authenticity, and a lifetime care guide." },
   { q: "How long does a bespoke ring take?", a: "The bespoke process typically takes 6 to 8 weeks from the initial consultation to the final delivery, depending on the complexity of the design." },
   { q: "Do you offer financing?", a: "Yes, we offer complimentary financing options through our partnered luxury concierges for qualified clients." },
   { q: "Where are your rings made?", a: "Every piece is handcrafted in our New York studio by master jewelers with an average of 22 years' experience." }

@@ -1,10 +1,11 @@
 import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
+import Image from '../components/Image';
+import HeroMain from '../assets/hero/hero-main.webp';
 
 const Hero = () => {
   const leftColRef = useRef(null);
   const rightColRef = useRef(null);
-  const imageRef = useRef(null);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -42,11 +43,9 @@ const Hero = () => {
 
       {/* Right Image Column */}
       <div className="w-full md:w-1/2 relative min-h-[60vh] md:min-h-0" ref={rightColRef}>
-        <div 
-          ref={imageRef}
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1000&auto=format&fit=crop')" }}
-        ></div>
+        <div className="absolute inset-0">
+          <Image src={HeroMain} alt="Hero Muse" className="w-full h-full" loading="eager" />
+        </div>
         
         {/* Floating Box overlay matching the image */}
         <div className="absolute top-12 left-12 bg-ivory/95 backdrop-blur-sm p-5 shadow-sm max-w-[240px]">
